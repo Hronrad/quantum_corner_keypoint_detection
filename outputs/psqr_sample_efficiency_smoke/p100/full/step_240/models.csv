@@ -1,0 +1,2 @@
+model,percent,cohort,seed,images,patches,parameters,batch_sha256,threshold,validation_f1,validation_ap,steps
+full,100,1,17,180,4500,97,6dcd95dc65e1f8d91f8eafd698bf3cb671709f730f4fa3395fd4138d8bd477a9,0.72804961476443,0.9346092503987241,0.9634048415040006,240
