@@ -1,0 +1,120 @@
+{
+  "data_path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\data\\feature_dataset_extended.npz",
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "training_seeds": [
+    17
+  ],
+  "noise_seeds": [
+    1001
+  ],
+  "train_noise_views": 2,
+  "epochs": 2,
+  "batch_size": 256,
+  "learning_rate": 0.01,
+  "optimizer": "Adam, default betas/eps, no weight decay",
+  "loss": "BCEWithLogits, positive weight computed on clean training labels",
+  "cpu_threads": 1,
+  "device": "cpu exact statevector",
+  "splits": {
+    "train": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "077647906a4ee4a609b1f2b918072e4bbd50232fe770c67c36a16b3e16dafcfb"
+    },
+    "val": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "833b64350a04cc35ccd734c3a29960d4a1a6d6ba2db1bb853d704ed34af6898e"
+    },
+    "test": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "57d7e3533a729cbb2bac8e55fa3e6e3a449044f03ca4b9cfb537a6a8abb14350"
+    }
+  },
+  "normalizer": {
+    "mean": [
+      0.9344052076339722,
+      0.3367966413497925
+    ],
+    "std": [
+      1.6726731061935425,
+      0.7033881545066833
+    ],
+    "clip": 3.0
+  },
+  "models": {
+    "phase_16p": "2q L2 Ry/Rz standardized lambda re-uploading, ZI/IZ/ZZ head",
+    "schmidt_25p": "2q L2 single normalized-spectrum Schmidt preparation, 12-observable head",
+    "phase_25p": "phase circuit with the exact Schmidt 12-observable head; readout/parameter control only"
+  },
+  "validation": "clean training selects clean-val AP; noise-aware selects AP on 50% clean + 50% uniformly weighted noisy validation; AP ties use lower BCE",
+  "main_curves": "clean-trained/clean-val threshold versus noise-aware-trained/mixed-val threshold; includes validation adaptation",
+  "no_test_selection": true,
+  "metric_pr_auc": "non-interpolated average precision, tie-grouped; not trapezoidal AUC",
+  "aggregation": "average paired noise repeats within training seed, then mean and sample SD across training seeds",
+  "status": "complete",
+  "smoke": true,
+  "noise_kind": "salt_and_pepper",
+  "train_probabilities": [
+    0.02,
+    0.08
+  ],
+  "test_probabilities": [
+    0.0,
+    0.04,
+    0.15
+  ],
+  "noise": "Per full-image pixel: p/2 set to 0, p/2 set to 1, 1-p unchanged; before 9x9 patch extraction",
+  "noise_coupling": "Fixed independent uniform corruption and polarity fields per split/noise_seed/image_id; nested masks across p",
+  "train_mixture": "per image per epoch: P(clean)=0.5; otherwise uniform p and cached independent view; one view per original patch per epoch",
+  "thresholds": "one exact best-val-F1 threshold per checkpoint/policy; frozen across p; ties choose lowest threshold; clean_val and mixed_val both retained",
+  "reference_dir": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\qpp_schmidt_gaussian_noise_aware",
+  "reference_protocol_sha256": "dd38b0891febf834f8dee5d87998a857083225458642a9e27fe388d7534596f6",
+  "preserved_protocol_fields": [
+    "data_path",
+    "data_sha256",
+    "training_seeds",
+    "noise_seeds",
+    "train_noise_views",
+    "epochs",
+    "batch_size",
+    "learning_rate",
+    "optimizer",
+    "loss",
+    "cpu_threads",
+    "device",
+    "splits",
+    "normalizer",
+    "models",
+    "validation",
+    "main_curves",
+    "no_test_selection",
+    "metric_pr_auc",
+    "aggregation"
+  ],
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "torch": "2.12.1+cu132",
+  "source_sha256": {
+    "scripts\\run_qpp_schmidt_gaussian_noise_aware.py": "174ac592f6236c6e6d381b683f0cf5b60e0f1809f548269f577d42089477b3cb",
+    "scripts\\run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "qcd_data\\features.py": "13d326b832e878416e11bb400ac1af8c68a5bfa22dd58a4a75aed8c666df68af",
+    "qcd_data\\synthetic.py": "dc0a6523638326e77794aa3afe22fd03694b11ec264d7a7c8b7c97c09bf15fe2",
+    "qpp_corner_qnn_github_package\\src\\qpp_corner\\qnn_torch.py": "dea4caa8e1144039caf6fdfa1b243f88307f8c030357371e175ffe6aa711e444",
+    "qpp_corner_qnn_github_package\\src\\qpp_corner\\matched_encoding.py": "167f41c92c547ba0bb6c180d8e6ab8262a23d64852cd7a498ab6efb17d1f9110",
+    "scripts\\run_qpp_schmidt_saltpepper_noise_aware.py": "32b330fc495c8594715adb9824e8a024788202b895ae0a32fd212eb34562cba3"
+  },
+  "feature_cache_sha256": "c18485c2515f3820dc2e9593e19bad0231fb418d4f6a06a5b2cb7e07a5d840ed",
+  "elapsed_seconds": 1.6398077999911038,
+  "completed_trainings": 6
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "smoke": false,
+  "replayed_checkpoints": 40,
+  "verified_metric_rows": 2720,
+  "maximum_prediction_replay_error": 0.0,
+  "equal_optimizer_steps": 1080,
+  "equal_train_samples": 4500,
+  "checks": [
+    "source/data/cache/checkpoint hashes",
+    "image-disjoint splits",
+    "clean-train-only normalization",
+    "paired clean/aware initialization",
+    "paired per-image augmentation schedules",
+    "validation-only checkpoint selection",
+    "validation-only frozen thresholds",
+    "exact saved-validation and held-out test prediction replay",
+    "all raw confusion matrices and metrics",
+    "noise-then-training-seed aggregation",
+    "paired adaptation gains"
+  ],
+  "protocol_sha256": "d2db479cc6e1b65513ee7e0584fc94de5125491467358c8f3c84a44d02fc26e3",
+  "results_sha256": "8ec6a3df3e3918c303050e19d44c0f02a56ec4509afe6fdda81313997cb99f3a"
+}

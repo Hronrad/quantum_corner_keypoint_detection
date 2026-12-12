@@ -1,0 +1,14 @@
+{
+  "model": "5d_qnn",
+  "seed": 17,
+  "best_epoch": 1,
+  "steps": 2,
+  "parameters": 51,
+  "threshold": 0.49884026274844523,
+  "validation_f1": 0.8210526315789474,
+  "validation_ap": 0.7830626781993454,
+  "validation_loss": 1.0995092391967773,
+  "initial_parameters_sha256": "22da1c4d9b8fb79bcbae97021b6287db728a6d2cfc5380b465320860a222475d",
+  "seconds": 0.0720553999999538,
+  "checkpoint_sha256": "d00e5e87babf7ada4e3b43651ba84ed9a6a4eaf30195e96815c7643a6ed2139c"
+}

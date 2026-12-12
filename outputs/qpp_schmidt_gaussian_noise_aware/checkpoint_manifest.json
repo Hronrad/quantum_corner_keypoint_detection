@@ -1,0 +1,122 @@
+[
+  {
+    "path": "runs\\seed_17\\phase_16p_clean\\best_model.pt",
+    "sha256": "87d47db05aeb64490a29874103df53ac18bc59b43bfeb159dffd533589381379"
+  },
+  {
+    "path": "runs\\seed_17\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "549446de6c865af656bf2064f657a95a6301cde33f973214b76e8bcdfc103ad9"
+  },
+  {
+    "path": "runs\\seed_17\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "960933d19cd3b5a4a3528cde9811f27b5f0b5f3ac2ece97d25cb4a640523e7b7"
+  },
+  {
+    "path": "runs\\seed_17\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "d6ced69ccdffe9ffb61f4f3a75c3c9a8fa7cd320baf9150808af63b69d7c3bd9"
+  },
+  {
+    "path": "runs\\seed_17\\phase_25p_clean\\best_model.pt",
+    "sha256": "a787df8245d7651391984ce8ab949cc2f60406c8d60f20249e2292e263cce0f6"
+  },
+  {
+    "path": "runs\\seed_17\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "bba4feb65ef31d8add563d91bfefd02d38407008f6ab88247730103bc49e7ff3"
+  },
+  {
+    "path": "runs\\seed_29\\phase_16p_clean\\best_model.pt",
+    "sha256": "302acd1047b48fabc0fb6af565ac3cce4eb7f941c290112aef134c65b293606c"
+  },
+  {
+    "path": "runs\\seed_29\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "6c5d4d35bff2b5c1d6bbad71d93eaa18b47cc417182398852159660d71cc6bbc"
+  },
+  {
+    "path": "runs\\seed_29\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "6f97c7ae9807ddd0e82b1e1f0839332d94a0ff191f8b2dfaabbb059f3465daa7"
+  },
+  {
+    "path": "runs\\seed_29\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "2f9686c9ae8f88b4291fd52550461822d68e248391ecc9552863077e8f3ed759"
+  },
+  {
+    "path": "runs\\seed_29\\phase_25p_clean\\best_model.pt",
+    "sha256": "1c95393325f13456f7aa211de72c813a66898c315740807f8f78b73f4d884f5b"
+  },
+  {
+    "path": "runs\\seed_29\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "991f8e943e54274b4d25e5f1dec37c059e4acf71fc5eed4690c7bedd0b337dce"
+  },
+  {
+    "path": "runs\\seed_41\\phase_16p_clean\\best_model.pt",
+    "sha256": "20a6fedf660403b58a15ee1acc4917064c95585f87f8ed942bd40215b1ed977a"
+  },
+  {
+    "path": "runs\\seed_41\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "4bfd37c8277d61a5a2c3babaff570f834534bb9aab0a34191fda8c3416b8cfdb"
+  },
+  {
+    "path": "runs\\seed_41\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "d25feffb4b195af5df85564087233c7581611e74ebe1662347755c33314a9e34"
+  },
+  {
+    "path": "runs\\seed_41\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "390199c8e5e7720c0f4019a34022d53934e3789775874595ab4e01eb012d73ab"
+  },
+  {
+    "path": "runs\\seed_41\\phase_25p_clean\\best_model.pt",
+    "sha256": "4516c0ee55e66e92b518aa71fe71e335c8be5fb1feb6083896f087b068abf8f9"
+  },
+  {
+    "path": "runs\\seed_41\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "5bb40722dd78a74013bf79e202f6055b23e2fc7ddcbf51bf3b82af0e0de24d4d"
+  },
+  {
+    "path": "runs\\seed_53\\phase_16p_clean\\best_model.pt",
+    "sha256": "73016ffdf262b41b10cf808dcf2be9cfdb8ccb2963e20bf6a73e5e7877f11aa3"
+  },
+  {
+    "path": "runs\\seed_53\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "d75602d7b079e0e073a4edaef7a2e2bba355ab9775d9a5b5f5effdedeabe2560"
+  },
+  {
+    "path": "runs\\seed_53\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "a3027773a60cf213f6b3e7d442fc893a064e385d0830b2f39d62e830899f3d72"
+  },
+  {
+    "path": "runs\\seed_53\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "d4f5d3a7ed68fe191d38eb0597f7d9310f6160e9eee250d863523c81f2df3916"
+  },
+  {
+    "path": "runs\\seed_53\\phase_25p_clean\\best_model.pt",
+    "sha256": "f08465e13a16d43ef6b6cbe10e4e4d7a952067cf26a62c53a0ccdd484429a1ed"
+  },
+  {
+    "path": "runs\\seed_53\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "ceb73fff1319efcdb29cde128c8f3aa1853c4363663a137aa71aa7703348bc7f"
+  },
+  {
+    "path": "runs\\seed_67\\phase_16p_clean\\best_model.pt",
+    "sha256": "f195f68ca96845c9dc39778647acd7b59e8420659e5a9a2d41ce5596b9d7e105"
+  },
+  {
+    "path": "runs\\seed_67\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "7ab7e116b4288ff4ac38ee97e6c983f88e590fa76154279ea28239e696ba4ed8"
+  },
+  {
+    "path": "runs\\seed_67\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "4f6948d9f7064d5986862e5d1cb259d99a37fb69e46edbcc46d9308b331941e0"
+  },
+  {
+    "path": "runs\\seed_67\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "07d989c7458a7b12b3834c31a199bc793c37c15bfc55568d5f8ca54577759584"
+  },
+  {
+    "path": "runs\\seed_67\\phase_25p_clean\\best_model.pt",
+    "sha256": "663a56253bfc5a98a7f277db8fcc16f805c0f661b9cc2a245765bdc71c9e976d"
+  },
+  {
+    "path": "runs\\seed_67\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "e5e1984f17cf4f564d7a513d866013647052ce4af6659d3efa50333411e9e4bf"
+  }
+]

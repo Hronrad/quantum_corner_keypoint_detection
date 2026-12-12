@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "smoke": false,
+  "data_path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\runs\\qnn_improvement\\noise_5d8d\\feature_dim_noise_comparison_data\\feature_dataset_8d.npz",
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "splits": {
+    "train": {
+      "samples": 4500,
+      "images": 180,
+      "positive_samples": 900,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 7.275957614183426e-12,
+      "ids_sha256": "511cf15cdec32ee04ef7fd07379e799b4e860b68a15224c9ccdd719808395538"
+    },
+    "val": {
+      "samples": 1500,
+      "images": 60,
+      "positive_samples": 300,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 0.0,
+      "ids_sha256": "0e3162ecad758dea729d5b2f75fe03f81edbc2f2d1b008240061dc895a7b0228"
+    },
+    "test": {
+      "samples": 1500,
+      "images": 60,
+      "positive_samples": 300,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 0.0,
+      "ids_sha256": "f1dce8bd51223168d0e0333bb70643e401c1d22e73540df700550b62b6179b7b"
+    }
+  },
+  "normalizer": {
+    "mean": [
+      0.0009982065813512438,
+      0.0021654798466091353,
+      0.8540218676348189,
+      0.8246385606948068,
+      -0.009235634658822973,
+      1.2037864284740631,
+      0.4748739992054601,
+      1.5955226790309307
+    ],
+    "std": [
+      0.10872391587734515,
+      0.10662183383232378,
+      1.5067426134090276,
+      1.4692775578696033,
+      0.6012048694099205,
+      1.9432498535425995,
+      1.053883322853748,
+      4.902746005879748
+    ],
+    "eps": 1e-08
+  },
+  "training_seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ],
+  "noise_seeds": [
+    1001,
+    2003,
+    3001,
+    4001,
+    5003
+  ],
+  "sigmas": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15,
+    0.16,
+    0.17,
+    0.18,
+    0.19,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "primary_integral_range": [
+    0.0,
+    0.2
+  ],
+  "epochs": 60,
+  "batch_size": 256,
+  "learning_rate": 0.01,
+  "eval_every": 5,
+  "models": {
+    "5d_qnn": {
+      "parameters": 51
+    },
+    "5d_mlp": {
+      "parameters": 737
+    },
+    "8d_qnn": {
+      "parameters": 81
+    },
+    "8d_mlp": {
+      "parameters": 1633
+    },
+    "5d_mlp_clipped": {
+      "parameters": 737
+    },
+    "8d_mlp_clipped": {
+      "parameters": 1633
+    }
+  },
+  "training": "Clean only; same full training data, minibatch order and update count; Adam without weight decay; positive-weighted BCE (negative/positive training ratio).",
+  "selection": "Clean validation AP every 5 epochs (or configured interval); AP ties lower clean validation BCE. All selection complete before test noise generation/inference.",
+  "threshold": "Maximize clean-validation F1, ties lowest threshold; frozen across test sigmas and noise repeats.",
+  "preprocessing": "Clean-training z-score only. QNN clips z to [-3,3] then multiplies pi/3. Standard MLP: unclipped z. Control MLP: exactly QNN input mapping; same architecture/init as standard MLP.",
+  "noise": "Full-image Gaussian: clip(image + sigma*Z, 0, 1), Z~N(0,1); then extract 9x9 patches and features. Shared field per image/noise seed across sigmas and all models.",
+  "aggregation": "Average noise repeats within each training seed; retain F1(sigma)/F1(0) per seed; mean and sample SD across training seeds, not CI.",
+  "primary_question": "Does QNN degrade more slowly? Compare normalized trapezoid integral of F1 retention on [0,0.20], alongside absolute F1, F1 drop and AP; retain all seeds and strengths.",
+  "secondary_range": "sigma=0.25,0.30 are additional stress tests, not included in primary integral.",
+  "limitations": "Single existing synthetic image-level split; parameters not matched; no per-model hyperparameter search; ideal statevector simulation; repeats are not new independent test images.",
+  "no_test_selection": true,
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "torch": "2.12.1+cu132",
+  "source_sha256": {
+    "scripts\\run_5d8d_gaussian_degradation.py": "bcbbf045784a201b8c04b9b83942f9af4a3d95520cb5913410366ba563e9d665",
+    "scripts\\qnn_5d8d_torch.py": "ab1f174533bd0fbd5b63d1b30fe3a1b8f7d296da6aa170d2a65b45d38078aaba",
+    "scripts\\run_5d8d_saltpepper_noise_aware.py": "a1d600e026cfc66edad551a8853bf1821bb5bdf9e0717953851958aabb9d1df0",
+    "scripts\\run_qpp_schmidt_gaussian_noise_aware.py": "174ac592f6236c6e6d381b683f0cf5b60e0f1809f548269f577d42089477b3cb",
+    "scripts\\run_qpp_schmidt_saltpepper_noise_aware.py": "32b330fc495c8594715adb9824e8a024788202b895ae0a32fd212eb34562cba3",
+    "scripts\\run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "qcd_data\\features.py": "13d326b832e878416e11bb400ac1af8c68a5bfa22dd58a4a75aed8c666df68af",
+    "qcd_data\\synthetic.py": "dc0a6523638326e77794aa3afe22fd03694b11ec264d7a7c8b7c97c09bf15fe2"
+  },
+  "feature_cache_sha256": "9f4e999dc09332834691861a65c6b6d6358ada78ea58563041966b5d44bf8101",
+  "completed_trainings": 30,
+  "metric_rows": 3330,
+  "elapsed_seconds": 339.13701379997656
+}

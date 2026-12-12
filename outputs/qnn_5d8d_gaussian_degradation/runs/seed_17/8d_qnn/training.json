@@ -1,0 +1,14 @@
+{
+  "model": "8d_qnn",
+  "seed": 17,
+  "best_epoch": 20,
+  "steps": 1080,
+  "parameters": 81,
+  "threshold": 0.6510941349551498,
+  "validation_f1": 0.9273021001615509,
+  "validation_ap": 0.9596138172276932,
+  "validation_loss": 0.18700574338436127,
+  "initial_parameters_sha256": "9a5b83d88dfef752d58b2ebf27fd4555a56c7dd6baf60273aae4f315a59695f2",
+  "seconds": 37.215703900001245,
+  "checkpoint_sha256": "f7c188a4c64f90a5768802fbe0f3c74ae5470c8aab033b0f5b78c6ae3f8d6c07"
+}

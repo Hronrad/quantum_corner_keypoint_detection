@@ -1,0 +1,20 @@
+{
+  "model": "5d_qnn",
+  "regime": "clean",
+  "seed": 53,
+  "best_epoch": 45,
+  "epochs": 60,
+  "steps": 1080,
+  "train_samples": 4500,
+  "parameters": 51,
+  "thresholds": {
+    "clean_val": 0.7911814511223106,
+    "mixed_val": 0.7588659629450472
+  },
+  "main_threshold_policy": "clean_val",
+  "best_validation_ap": 0.8287901088505366,
+  "best_validation_loss": 0.27213114500045776,
+  "initial_parameters_sha256": "222d34bf5c808740b94e14e9e5b717f22efc5b1e937e3dfe4b1f6d56fcd49d38",
+  "training_seconds": 21.312659599992912,
+  "checkpoint_sha256": "2df0c0f17c703ed7d63c7b273f7a03a3e7d461bd53f6c2f11fc4b841e560c7e6"
+}

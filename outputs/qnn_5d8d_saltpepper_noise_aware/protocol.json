@@ -1,0 +1,161 @@
+{
+  "status": "complete",
+  "smoke": false,
+  "data_path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\runs\\qnn_improvement\\noise_5d8d\\feature_dim_noise_comparison_data\\feature_dataset_8d.npz",
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "training_seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ],
+  "noise_seeds": [
+    1001,
+    2003,
+    3001
+  ],
+  "train_probabilities": [
+    0.01,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "test_probabilities": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.08,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "train_noise_views": 4,
+  "epochs": 60,
+  "batch_size": 256,
+  "eval_every": 5,
+  "learning_rate": 0.01,
+  "optimizer": "Adam, default betas/eps, no weight decay",
+  "loss": "BCEWithLogitsLoss, train negative/positive ratio as positive weight",
+  "device": "cpu",
+  "cpu_threads": 1,
+  "splits": {
+    "train": {
+      "samples": 4500,
+      "images": 180,
+      "positive_samples": 900,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 7.275957614183426e-12,
+      "ids_sha256": "511cf15cdec32ee04ef7fd07379e799b4e860b68a15224c9ccdd719808395538"
+    },
+    "val": {
+      "samples": 1500,
+      "images": 60,
+      "positive_samples": 300,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 0.0,
+      "ids_sha256": "0e3162ecad758dea729d5b2f75fe03f81edbc2f2d1b008240061dc895a7b0228"
+    },
+    "test": {
+      "samples": 1500,
+      "images": 60,
+      "positive_samples": 300,
+      "positive_fraction": 0.2,
+      "clean_reextraction_max_error": 0.0,
+      "ids_sha256": "f1dce8bd51223168d0e0333bb70643e401c1d22e73540df700550b62b6179b7b"
+    }
+  },
+  "normalizer": {
+    "mean": [
+      0.0009982065813512438,
+      0.0021654798466091353,
+      0.8540218676348189,
+      0.8246385606948068,
+      -0.009235634658822973,
+      1.2037864284740631,
+      0.4748739992054601,
+      1.5955226790309307
+    ],
+    "std": [
+      0.10872391587734515,
+      0.10662183383232378,
+      1.5067426134090276,
+      1.4692775578696033,
+      0.6012048694099205,
+      1.9432498535425995,
+      1.053883322853748,
+      4.902746005879748
+    ],
+    "eps": 1e-08
+  },
+  "features": {
+    "5D": [
+      "Ix",
+      "Iy",
+      "lambda1",
+      "lambda2",
+      "R"
+    ],
+    "8D": [
+      "Ix",
+      "Iy",
+      "Ix2",
+      "Iy2",
+      "IxIy",
+      "lambda1",
+      "lambda2",
+      "R"
+    ]
+  },
+  "models": {
+    "5d_qnn": {
+      "parameters": 51,
+      "description": "5 qubits, L3, RY/RZ data reuploading, RZ/RY/RZ trainable rotations, CNOT ring, all Z readout"
+    },
+    "5d_mlp": {
+      "parameters": 737,
+      "description": "5-32-16-1 ReLU MLP; PyTorch implementation"
+    },
+    "8d_qnn": {
+      "parameters": 81,
+      "description": "8 qubits, L2, same gates, learned Y/Z input scales, all Z + ring-neighbor ZZ readout"
+    },
+    "8d_mlp": {
+      "parameters": 1633,
+      "description": "8-48-24-1 ReLU MLP; PyTorch implementation"
+    }
+  },
+  "preprocessing": "Both fit z-score on clean training only. QNN clips z to [-3,3] and scales pi/3; MLP uses unclipped z, matching its standard preprocessing. Not a preprocessing-matched circuit-only comparison.",
+  "noise": "Full-image independent pixels: p/2 zero, p/2 one, 1-p unchanged; before 9x9 patch extraction; paired across all models",
+  "noise_coupling": "Nested masks across p; independent namespaces for train, val, test",
+  "train_mixture": "Per source image and epoch: 50% clean, otherwise uniform training p and cached view; one view per original sample per epoch",
+  "validation": "Clean models select clean-val AP; aware models select 50% clean + 50% uniformly weighted noisy-val AP; AP ties lower BCE; identical evaluation epochs for all models",
+  "thresholds": "Best validation F1 over unique scores; ties lowest threshold; fixed for all test p; clean_val and mixed_val both retained",
+  "main_curves": "clean-trained/clean_val versus noise-aware/mixed_val; gains include validation/checkpoint/threshold adaptation",
+  "aggregation": "Average noise repeats within each training seed, then mean and sample SD across training seeds; not confidence intervals",
+  "metric_pr_auc": "Tie-grouped non-interpolated average precision, not trapezoidal AUC",
+  "no_test_selection": true,
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "torch": "2.12.1+cu132",
+  "source_sha256": {
+    "scripts\\run_5d8d_saltpepper_noise_aware.py": "a1d600e026cfc66edad551a8853bf1821bb5bdf9e0717953851958aabb9d1df0",
+    "scripts\\qnn_5d8d_torch.py": "ab1f174533bd0fbd5b63d1b30fe3a1b8f7d296da6aa170d2a65b45d38078aaba",
+    "scripts\\run_qpp_schmidt_saltpepper_noise_aware.py": "32b330fc495c8594715adb9824e8a024788202b895ae0a32fd212eb34562cba3",
+    "scripts\\run_qpp_schmidt_gaussian_noise_aware.py": "174ac592f6236c6e6d381b683f0cf5b60e0f1809f548269f577d42089477b3cb",
+    "scripts\\run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "qcd_data\\features.py": "13d326b832e878416e11bb400ac1af8c68a5bfa22dd58a4a75aed8c666df68af",
+    "qcd_data\\synthetic.py": "dc0a6523638326e77794aa3afe22fd03694b11ec264d7a7c8b7c97c09bf15fe2",
+    "qnn_circuit.py": "ede26debbd132ca1203065e9bb08c1779f075ed995268b7ab779e350d61e4458"
+  },
+  "feature_cache_sha256": "8882e73ab6ce39e7440d38af9b0b32d1b261e16baccd0363de8d495bd7fe3637",
+  "completed_trainings": 40,
+  "elapsed_seconds": 681.4153044999985
+}

@@ -1,0 +1,118 @@
+{
+  "device": "cuda",
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ],
+  "noise_seeds": [
+    1001,
+    2003,
+    3001
+  ],
+  "sigmas": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15,
+    0.16,
+    0.17,
+    0.18,
+    0.19,
+    0.2,
+    0.21,
+    0.22,
+    0.23,
+    0.24,
+    0.25,
+    0.26,
+    0.27,
+    0.28,
+    0.29,
+    0.3
+  ],
+  "models": [
+    "single_full",
+    "full",
+    "mlp_full"
+  ],
+  "budget": "all",
+  "anchor_checks": [
+    {
+      "sigma": 0.0,
+      "repeat": 0,
+      "max_probability_error": 1.5022871779901692e-07
+    },
+    {
+      "sigma": 0.04,
+      "repeat": 1001,
+      "max_probability_error": 1.8559610026613882e-07
+    },
+    {
+      "sigma": 0.04,
+      "repeat": 2003,
+      "max_probability_error": 1.8298639670177863e-07
+    },
+    {
+      "sigma": 0.04,
+      "repeat": 3001,
+      "max_probability_error": 2.046040648018277e-07
+    },
+    {
+      "sigma": 0.08,
+      "repeat": 1001,
+      "max_probability_error": 1.938742568707852e-07
+    },
+    {
+      "sigma": 0.08,
+      "repeat": 2003,
+      "max_probability_error": 2.485519476347342e-07
+    },
+    {
+      "sigma": 0.08,
+      "repeat": 3001,
+      "max_probability_error": 2.334648220858604e-07
+    }
+  ],
+  "checkpoints": {
+    "spectral/models.csv": "426b3e6da4f0e51fea6bec1c4c77a14b3bf9596c9f540164db72772f0c7c21aa",
+    "spectral/selected.npz": "218719c74a5343f6e8f8d0be3393077381324fad282e3de0a8b3fe29fd5a8e51",
+    "spectral/predictions.npz": "b3e8226076ca4a230e72cb2f601530903ff68306b1c7e5b637243d846e7ebce8",
+    "mlp_full/models.csv": "0a3a4a76ad28b7994bb041380271c2e7ae0ad21d33565385ecb0ac48476371de",
+    "mlp_full/selected.npz": "074cab59f6653e8a803483d927baec5bc935bf309c63068e92a01df88e0c7ebe",
+    "mlp_full/predictions.npz": "561ed1e7f391839254ed40386ded951789d7cec9807876615b4d56119eba42eb"
+  },
+  "script_sha256": "1f8fe012cd7d2d7577a3d5bae5c03f4440c4a58ae93480c8be1920c207519d10",
+  "layout": "scores[view, model * n_seeds + seed_index, test_candidate]; order in raw.csv",
+  "bootstrap": "2000 paired test-image resamples, seed 9147, fixed trained models and noise",
+  "mean_curve_f1": {
+    "single_full": 0.5326180313312929,
+    "full": 0.6363542539074485,
+    "mlp_full": 0.6772076646185246
+  },
+  "mean_curve_f1_delta_ci95": {
+    "single_full": [
+      0.0977092659244425,
+      0.1100158297819749
+    ],
+    "mlp_full": [
+      -0.045176523680315286,
+      -0.03637444146238633
+    ]
+  }
+}

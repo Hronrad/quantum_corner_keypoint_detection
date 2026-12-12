@@ -1,0 +1,14 @@
+{
+  "model": "8d_mlp_clipped",
+  "seed": 67,
+  "best_epoch": 30,
+  "steps": 1080,
+  "parameters": 1633,
+  "threshold": 0.6964145986131479,
+  "validation_f1": 0.9283387622149837,
+  "validation_ap": 0.9647550625310903,
+  "validation_loss": 0.20949386060237885,
+  "initial_parameters_sha256": "a7a544a56030f4bc2274cbe84cc53f10a7e7c1f233cec0e8e1fd4705f3a63886",
+  "seconds": 0.69747680000728,
+  "checkpoint_sha256": "796d01060e19a0b0b60d3d325f750cf925cb0b74da63d0daef4defa4dc8881c5"
+}

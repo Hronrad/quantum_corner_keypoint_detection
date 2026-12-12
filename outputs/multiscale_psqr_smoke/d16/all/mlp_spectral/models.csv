@@ -1,0 +1,2 @@
+model,seed,parameters,epoch,val_ap,threshold,val_f1
+mlp_spectral,17,81,2,0.7290457498252854,0.5167086620415112,0.8297872340425532

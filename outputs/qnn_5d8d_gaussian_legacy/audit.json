@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "replayed_checkpoints": 4,
+  "verified_rows": 92,
+  "max_prediction_replay_error": 0.0,
+  "results_sha256": "d5db3983b0d7e3b5aca04278d68fa032e18569083c69ea2db61641b7d78cdb3a",
+  "protocol_sha256": "86172c49aecfd637612a17dd44e62da19784e67b80327fd460ddadea47c8e75a",
+  "max_archived_anchor_f1_error": 0.026584009396533048
+}

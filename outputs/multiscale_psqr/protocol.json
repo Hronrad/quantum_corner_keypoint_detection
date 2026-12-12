@@ -1,0 +1,166 @@
+{
+  "status": "complete",
+  "smoke": false,
+  "seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ],
+  "views": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "blur_0.9",
+      0
+    ],
+    [
+      "zoom_0.8",
+      0
+    ],
+    [
+      "zoom_1.25",
+      0
+    ],
+    [
+      "gaussian_0.04",
+      1001
+    ],
+    [
+      "gaussian_0.04",
+      2003
+    ],
+    [
+      "gaussian_0.04",
+      3001
+    ],
+    [
+      "gaussian_0.08",
+      1001
+    ],
+    [
+      "gaussian_0.08",
+      2003
+    ],
+    [
+      "gaussian_0.08",
+      3001
+    ],
+    [
+      "sp_0.03",
+      1001
+    ],
+    [
+      "sp_0.03",
+      2003
+    ],
+    [
+      "sp_0.03",
+      3001
+    ]
+  ],
+  "scales": [
+    0.0,
+    1.0,
+    0.5,
+    2.0,
+    0.75,
+    1.25,
+    1.5,
+    2.5
+  ],
+  "dims": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "epochs": 60,
+  "batch": 256,
+  "lr": 0.01,
+  "eval_interval": 5,
+  "splits": {
+    "train": {
+      "samples": 4500,
+      "source_images": 180,
+      "positive_fraction": 0.2,
+      "positive_samples": 900,
+      "clean_feature_max_reproduction_error": 7.275957614183426e-12,
+      "image_ids_sha256": "511cf15cdec32ee04ef7fd07379e799b4e860b68a15224c9ccdd719808395538"
+    },
+    "val": {
+      "samples": 1500,
+      "source_images": 60,
+      "positive_fraction": 0.2,
+      "positive_samples": 300,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "0e3162ecad758dea729d5b2f75fe03f81edbc2f2d1b008240061dc895a7b0228"
+    },
+    "test": {
+      "samples": 1500,
+      "source_images": 60,
+      "positive_fraction": 0.2,
+      "positive_samples": 300,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "f1dce8bd51223168d0e0333bb70643e401c1d22e73540df700550b62b6179b7b"
+    }
+  },
+  "few_image_ids": [
+    2,
+    6,
+    14,
+    17,
+    19,
+    34,
+    51,
+    63,
+    67,
+    84,
+    87,
+    92,
+    101,
+    102,
+    113,
+    119,
+    135,
+    145,
+    162,
+    167,
+    193,
+    196,
+    198,
+    201,
+    206,
+    226,
+    231,
+    242,
+    250,
+    260,
+    264,
+    267,
+    270,
+    280,
+    298,
+    299
+  ],
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "device": "cuda",
+  "python": "3.12.13",
+  "scipy": "1.18.0",
+  "torch": "2.12.1+cu132",
+  "numpy": "2.4.4",
+  "sources": {
+    "multiscale_psqr.py": "02237184060995e3deb45f4255f0b4f4ad340307be3ab90a81b72c8f83182f47",
+    "run_multiscale_psqr.py": "2fa870e7d5be3358fa3fc7711863efae6e707d53d49551b232ee74bb624d845c",
+    "run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "run_qpp_schmidt_gaussian_noise_aware.py": "174ac592f6236c6e6d381b683f0cf5b60e0f1809f548269f577d42089477b3cb",
+    "run_qpp_schmidt_saltpepper_noise_aware.py": "32b330fc495c8594715adb9824e8a024788202b895ae0a32fd212eb34562cba3"
+  },
+  "training_seconds": 97.19136649998836,
+  "elapsed_seconds": 103.37862849998055,
+  "fits": 260,
+  "test_rows": 3380
+}

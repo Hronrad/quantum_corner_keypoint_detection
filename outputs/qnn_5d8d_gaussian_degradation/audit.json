@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "replayed_checkpoints": 30,
+  "verified_metric_rows": 3330,
+  "maximum_prediction_replay_error": 0.0,
+  "reextracted_noise_views": 3,
+  "results_sha256": "48dc7c858a0d3f355402543e4b9b5a281f8f76618b1c26765a586ee684a5f55f",
+  "protocol_sha256": "a18f580b363f173157067c96ef77898d1851d3127618afb36ff8c8bd1aaa4f3e",
+  "auditor_sha256": "b94812803180929044e131e8009c04b6c39a63f4de4d89610d57d350932c5061",
+  "equal_optimizer_steps": 1080
+}

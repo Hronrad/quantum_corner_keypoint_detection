@@ -1,0 +1,517 @@
+{
+  "action": "redraw_archived_results_no_training_no_new_noise_tests",
+  "sources_sha256": {
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\qnn_improvement\\noise_5d8d\\feature_dim_noise_comparison.json": "4385b83334efef685f42a334478c2f524441d2e062baa98eec40b340464a8c98",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\qnn_improvement\\noise_5d8d\\saltpepper_sweep_5d8d.json": "cc402f2aeff3a25fea5f2a2497afe8a7467511190d7a7d2e20f30df302a030cb",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\scripts\\draw_5d8d_noise_figure7.py": "ecc082eafc5ccea7659972621f48c5b0aab019729906fc2d95bed2aa14d69ae7"
+  },
+  "source_rows": [
+    {
+      "feature_dim": "5D",
+      "case": "clean",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.27476730942726135,
+      "precision": 0.933993399339934,
+      "recall": 0.9433333333333334,
+      "f1": 0.9386401326699834,
+      "pr_auc": 0.9813959008655981
+    },
+    {
+      "feature_dim": "5D",
+      "case": "clean",
+      "method": "QNN",
+      "train_samples": 160,
+      "test_samples": 1500,
+      "threshold": 0.4852156341075897,
+      "precision": 0.7288135593220338,
+      "recall": 0.86,
+      "f1": 0.7889908256880734,
+      "pr_auc": 0.727066241745518
+    },
+    {
+      "feature_dim": "5D",
+      "case": "gaussian_0.04",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.27476730942726135,
+      "precision": 0.8780487804878049,
+      "recall": 0.96,
+      "f1": 0.9171974522292994,
+      "pr_auc": 0.9779766715036509
+    },
+    {
+      "feature_dim": "5D",
+      "case": "gaussian_0.04",
+      "method": "QNN",
+      "train_samples": 160,
+      "test_samples": 1500,
+      "threshold": 0.4852156341075897,
+      "precision": 0.7329545454545454,
+      "recall": 0.86,
+      "f1": 0.7914110429447853,
+      "pr_auc": 0.732432938568296
+    },
+    {
+      "feature_dim": "5D",
+      "case": "gaussian_0.08",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.27476730942726135,
+      "precision": 0.4843492586490939,
+      "recall": 0.98,
+      "f1": 0.6482910694597575,
+      "pr_auc": 0.9073093609570799
+    },
+    {
+      "feature_dim": "5D",
+      "case": "gaussian_0.08",
+      "method": "QNN",
+      "train_samples": 160,
+      "test_samples": 1500,
+      "threshold": 0.4852156341075897,
+      "precision": 0.6658415841584159,
+      "recall": 0.8966666666666666,
+      "f1": 0.7642045454545454,
+      "pr_auc": 0.7035017794517242
+    },
+    {
+      "feature_dim": "5D",
+      "case": "blur_0.9",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.27476730942726135,
+      "precision": 0.9668508287292817,
+      "recall": 0.5833333333333334,
+      "f1": 0.7276507276507277,
+      "pr_auc": 0.9446704098558719
+    },
+    {
+      "feature_dim": "5D",
+      "case": "blur_0.9",
+      "method": "QNN",
+      "train_samples": 160,
+      "test_samples": 1500,
+      "threshold": 0.4852156341075897,
+      "precision": 0.7016574585635359,
+      "recall": 0.42333333333333334,
+      "f1": 0.5280665280665281,
+      "pr_auc": 0.696690693867786
+    },
+    {
+      "feature_dim": "5D",
+      "case": "saltpepper_0.03",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.27476730942726135,
+      "precision": 0.4309063893016345,
+      "recall": 0.9666666666666667,
+      "f1": 0.5960945529290853,
+      "pr_auc": 0.7110648198478766
+    },
+    {
+      "feature_dim": "5D",
+      "case": "saltpepper_0.03",
+      "method": "QNN",
+      "train_samples": 160,
+      "test_samples": 1500,
+      "threshold": 0.4852156341075897,
+      "precision": 0.5481927710843374,
+      "recall": 0.91,
+      "f1": 0.6842105263157895,
+      "pr_auc": 0.5664381721715229
+    },
+    {
+      "feature_dim": "8D",
+      "case": "clean",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.050817374140024185,
+      "precision": 0.8895705521472392,
+      "recall": 0.9666666666666667,
+      "f1": 0.9265175718849841,
+      "pr_auc": 0.9756130275391565
+    },
+    {
+      "feature_dim": "8D",
+      "case": "clean",
+      "method": "QNN",
+      "train_samples": 220,
+      "test_samples": 1500,
+      "threshold": 0.7114330530166626,
+      "precision": 0.7948717948717948,
+      "recall": 0.8266666666666667,
+      "f1": 0.8104575163398693,
+      "pr_auc": 0.8289157985691817
+    },
+    {
+      "feature_dim": "8D",
+      "case": "gaussian_0.04",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.050817374140024185,
+      "precision": 0.8588235294117647,
+      "recall": 0.9733333333333334,
+      "f1": 0.9125,
+      "pr_auc": 0.9643714007340294
+    },
+    {
+      "feature_dim": "8D",
+      "case": "gaussian_0.04",
+      "method": "QNN",
+      "train_samples": 220,
+      "test_samples": 1500,
+      "threshold": 0.7114330530166626,
+      "precision": 0.7808641975308642,
+      "recall": 0.8433333333333334,
+      "f1": 0.8108974358974359,
+      "pr_auc": 0.8321410149882655
+    },
+    {
+      "feature_dim": "8D",
+      "case": "gaussian_0.08",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.050817374140024185,
+      "precision": 0.676605504587156,
+      "recall": 0.9833333333333333,
+      "f1": 0.8016304347826086,
+      "pr_auc": 0.8946755846983822
+    },
+    {
+      "feature_dim": "8D",
+      "case": "gaussian_0.08",
+      "method": "QNN",
+      "train_samples": 220,
+      "test_samples": 1500,
+      "threshold": 0.7114330530166626,
+      "precision": 0.6844783715012722,
+      "recall": 0.8966666666666666,
+      "f1": 0.7763347763347763,
+      "pr_auc": 0.8066041470610901
+    },
+    {
+      "feature_dim": "8D",
+      "case": "blur_0.9",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.050817374140024185,
+      "precision": 0.975609756097561,
+      "recall": 0.5333333333333333,
+      "f1": 0.6896551724137931,
+      "pr_auc": 0.8899502556315595
+    },
+    {
+      "feature_dim": "8D",
+      "case": "blur_0.9",
+      "method": "QNN",
+      "train_samples": 220,
+      "test_samples": 1500,
+      "threshold": 0.7114330530166626,
+      "precision": 0.7005988023952096,
+      "recall": 0.39,
+      "f1": 0.5010706638115632,
+      "pr_auc": 0.7137114828372428
+    },
+    {
+      "feature_dim": "8D",
+      "case": "saltpepper_0.03",
+      "method": "MLP",
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "threshold": 0.050817374140024185,
+      "precision": 0.40437158469945356,
+      "recall": 0.9866666666666667,
+      "f1": 0.5736434108527132,
+      "pr_auc": 0.6831833235602126
+    },
+    {
+      "feature_dim": "8D",
+      "case": "saltpepper_0.03",
+      "method": "QNN",
+      "train_samples": 220,
+      "test_samples": 1500,
+      "threshold": 0.7114330530166626,
+      "precision": 0.5224171539961013,
+      "recall": 0.8933333333333333,
+      "f1": 0.6592865928659286,
+      "pr_auc": 0.5197748709711483
+    }
+  ],
+  "figures": {
+    "qnn_5d8d_noise_figure7": {
+      "plotted_series": [
+        {
+          "dimension": "5D",
+          "model": "QNN",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.7889908256880734,
+            0.7914110429447853,
+            0.7642045454545454,
+            0.5280665280665281,
+            0.6842105263157895
+          ]
+        },
+        {
+          "dimension": "5D",
+          "model": "MLP",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9386401326699834,
+            0.9171974522292994,
+            0.6482910694597575,
+            0.7276507276507277,
+            0.5960945529290853
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "QNN",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.8104575163398693,
+            0.8108974358974359,
+            0.7763347763347763,
+            0.5010706638115632,
+            0.6592865928659286
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "MLP",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9265175718849841,
+            0.9125,
+            0.8016304347826086,
+            0.6896551724137931,
+            0.5736434108527132
+          ]
+        },
+        {
+          "dimension": "5D",
+          "model": "QNN",
+          "metric": "pr_auc",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.727066241745518,
+            0.732432938568296,
+            0.7035017794517242,
+            0.696690693867786,
+            0.5664381721715229
+          ]
+        },
+        {
+          "dimension": "5D",
+          "model": "MLP",
+          "metric": "pr_auc",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9813959008655981,
+            0.9779766715036509,
+            0.9073093609570799,
+            0.9446704098558719,
+            0.7110648198478766
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "QNN",
+          "metric": "pr_auc",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.8289157985691817,
+            0.8321410149882655,
+            0.8066041470610901,
+            0.7137114828372428,
+            0.5197748709711483
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "MLP",
+          "metric": "pr_auc",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9756130275391565,
+            0.9643714007340294,
+            0.8946755846983822,
+            0.8899502556315595,
+            0.6831833235602126
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qnn_5d8d_noise_figure7.png",
+          "sha256": "72325dfd40cad4060fa19acf0186df212452b89733583a6c3ee0eaf10014721e"
+        },
+        {
+          "path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qnn_5d8d_noise_figure7.svg",
+          "sha256": "da0ad837cb59465b59b270e17b5c8392e27cbc751a4c4b31bb9f9f84f21e9928"
+        }
+      ]
+    },
+    "qnn_5d8d_noise_figure7_f1": {
+      "plotted_series": [
+        {
+          "dimension": "5D",
+          "model": "QNN",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.7889908256880734,
+            0.7914110429447853,
+            0.7642045454545454,
+            0.5280665280665281,
+            0.6842105263157895
+          ]
+        },
+        {
+          "dimension": "5D",
+          "model": "MLP",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9386401326699834,
+            0.9171974522292994,
+            0.6482910694597575,
+            0.7276507276507277,
+            0.5960945529290853
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "QNN",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.8104575163398693,
+            0.8108974358974359,
+            0.7763347763347763,
+            0.5010706638115632,
+            0.6592865928659286
+          ]
+        },
+        {
+          "dimension": "8D",
+          "model": "MLP",
+          "metric": "f1",
+          "cases": [
+            "clean",
+            "gaussian_0.04",
+            "gaussian_0.08",
+            "blur_0.9",
+            "saltpepper_0.03"
+          ],
+          "values": [
+            0.9265175718849841,
+            0.9125,
+            0.8016304347826086,
+            0.6896551724137931,
+            0.5736434108527132
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qnn_5d8d_noise_figure7_f1.png",
+          "sha256": "6951c3ff2b26ace8f15af0a575c05728fc8debf42e5832ffe92034a16ea0e03a"
+        },
+        {
+          "path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qnn_5d8d_noise_figure7_f1.svg",
+          "sha256": "5f540f4b59e2c904a13b24fd33fa42cdda881e3e9366d9f9a17de7b61d07cd89"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "All five requested conditions are retained; categorical x-axis is not a common noise-intensity scale.",
+    "Clean-trained models with thresholds selected once on clean validation; no noise-aware training.",
+    "Single-run results; not five-seed averages and no uncertainty bands inferred.",
+    "Training samples differ: QNN 160/220 versus MLP 4500; shared held-out test set has 1500 patches.",
+    "MLP PR-AUC is higher in every case. The QNN F1 advantage applies only to specified conditions.",
+    "Use current raw JSON, not the older prose report's differing MLP values."
+  ],
+  "caption_zh": "在该存档干净训练、固定干净验证阈值协议下，椒盐噪声 p=0.03 时，5D 和 8D QNN 的 F1 分别比对应 MLP 高 8.81 和 8.56 个百分点；5D QNN 在 Gaussian 0.08 下高 11.59 个百分点。训练样本量未配平，所示为单次实验结果，不代表各类噪声下的全面优势。"
+}

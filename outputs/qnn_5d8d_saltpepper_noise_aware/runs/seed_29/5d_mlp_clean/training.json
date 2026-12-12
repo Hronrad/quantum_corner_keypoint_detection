@@ -1,0 +1,20 @@
+{
+  "model": "5d_mlp",
+  "regime": "clean",
+  "seed": 29,
+  "best_epoch": 30,
+  "epochs": 60,
+  "steps": 1080,
+  "train_samples": 4500,
+  "parameters": 737,
+  "thresholds": {
+    "clean_val": 0.472854699403122,
+    "mixed_val": 0.9595371084301992
+  },
+  "main_threshold_policy": "clean_val",
+  "best_validation_ap": 0.9593923918452035,
+  "best_validation_loss": 0.17644689977169037,
+  "initial_parameters_sha256": "6cff6bc30b1b96b153e8976dcd151062d773d79b100323712637f1a97c23dba1",
+  "training_seconds": 0.7218710999877658,
+  "checkpoint_sha256": "de3c3ac7a6f1d9d0cf2a092517ebfa1701a539ae01a2faa00c5f7032451bfd77"
+}

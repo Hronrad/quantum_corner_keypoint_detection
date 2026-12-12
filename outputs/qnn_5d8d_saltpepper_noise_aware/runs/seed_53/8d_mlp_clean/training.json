@@ -1,0 +1,20 @@
+{
+  "model": "8d_mlp",
+  "regime": "clean",
+  "seed": 53,
+  "best_epoch": 25,
+  "epochs": 60,
+  "steps": 1080,
+  "train_samples": 4500,
+  "parameters": 1633,
+  "thresholds": {
+    "clean_val": 0.7484713517038769,
+    "mixed_val": 0.9675233280596492
+  },
+  "main_threshold_policy": "clean_val",
+  "best_validation_ap": 0.9670829306544084,
+  "best_validation_loss": 0.1843206137418747,
+  "initial_parameters_sha256": "9f72caa0162a6b852039fdd2ea1d28cedd37067d3dd70873c6a8332175e20616",
+  "training_seconds": 0.7432833999919239,
+  "checkpoint_sha256": "4749780a879e331ab6b898806912441b03687ec916619c405cabd74455d898d9"
+}

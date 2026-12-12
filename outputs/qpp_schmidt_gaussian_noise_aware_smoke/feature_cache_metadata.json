@@ -1,0 +1,52 @@
+{
+  "train": [
+    {
+      "sigma": 0.0,
+      "noise_seed": 0
+    },
+    {
+      "sigma": 0.02,
+      "noise_seed": 41001
+    },
+    {
+      "sigma": 0.02,
+      "noise_seed": 41002
+    },
+    {
+      "sigma": 0.08,
+      "noise_seed": 41001
+    },
+    {
+      "sigma": 0.08,
+      "noise_seed": 41002
+    }
+  ],
+  "val": [
+    {
+      "sigma": 0.0,
+      "noise_seed": 0
+    },
+    {
+      "sigma": 0.02,
+      "noise_seed": 52001
+    },
+    {
+      "sigma": 0.08,
+      "noise_seed": 52001
+    }
+  ],
+  "test": [
+    {
+      "sigma": 0.0,
+      "noise_seed": 0
+    },
+    {
+      "sigma": 0.04,
+      "noise_seed": 1001
+    },
+    {
+      "sigma": 0.15,
+      "noise_seed": 1001
+    }
+  ]
+}

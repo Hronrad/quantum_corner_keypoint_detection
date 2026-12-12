@@ -1,0 +1,138 @@
+{
+  "action": "redraw_existing_results_no_training",
+  "model": "Phase-coordinate QPP-QNN, 2q L2, lambda12",
+  "source_sha256": {
+    "outputs\\qpp\\noise\\qpp_noise_robustness_results.json": "61ba49ac56ce1d25a36a1525b33c5b85ebe0e046fe534c8f76167dec803a32b8",
+    "outputs\\qpp\\noise_aware\\qpp_noise_aware_results.json": "4f4e2bd3b9dd28a3ea5ebff80a68c437d931f56e18ef71807f66ab2dcd092172",
+    "scripts\\draw_phase_qpp_noise_figure7.py": "da798435172f979945224a87565c0858d15229a7c3f612d907d96ab706dd524f"
+  },
+  "panel_a": [
+    {
+      "case": "clean",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.8810975609756098,
+      "recall": 0.9633333333333334,
+      "f1": 0.9203821656050956,
+      "roc_auc": 0.9917722222222222,
+      "pr_auc": 0.9492977619045871
+    },
+    {
+      "case": "gaussian_0.04",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.8533724340175953,
+      "recall": 0.97,
+      "f1": 0.9079563182527302,
+      "roc_auc": 0.9911416666666667,
+      "pr_auc": 0.9480667655773314
+    },
+    {
+      "case": "gaussian_0.08",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.7078384798099763,
+      "recall": 0.9933333333333333,
+      "f1": 0.826629680998613,
+      "roc_auc": 0.9876305555555556,
+      "pr_auc": 0.9254266740784048
+    },
+    {
+      "case": "blur_0.9",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.9691358024691358,
+      "recall": 0.5233333333333333,
+      "f1": 0.6796536796536796,
+      "roc_auc": 0.9616694444444445,
+      "pr_auc": 0.8667603593116899
+    },
+    {
+      "case": "saltpepper_0.03",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.3333333333333333,
+      "recall": 0.9766666666666667,
+      "f1": 0.49703138252756573,
+      "roc_auc": 0.7999083333333332,
+      "pr_auc": 0.3719486487091915
+    }
+  ],
+  "panel_b": [
+    {
+      "name": "clean_train_saltpepper_test",
+      "model_name": "qpp_qnn2_clean_train",
+      "feature_set": "lambda12",
+      "n_qubits": 2,
+      "layers": 2,
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "val_f1": 0.9161290322580645,
+      "threshold": 0.6465219031296301,
+      "precision": 0.3767560664112388,
+      "recall": 0.9833333333333333,
+      "f1": 0.5447830101569714,
+      "roc_auc": 0.8418,
+      "pr_auc": 0.48567423081358496,
+      "setting": "clean train"
+    },
+    {
+      "name": "noise_aware_train_saltpepper_test",
+      "model_name": "qpp_qnn2_noise_aware",
+      "feature_set": "lambda12",
+      "n_qubits": 2,
+      "layers": 2,
+      "train_samples": 22500,
+      "test_samples": 1500,
+      "val_f1": 0.7768987341772152,
+      "threshold": 0.8453675461981172,
+      "precision": 0.6407035175879398,
+      "recall": 0.85,
+      "f1": 0.7306590257879656,
+      "roc_auc": 0.9326625,
+      "pr_auc": 0.7712406449656249,
+      "setting": "noise-aware train",
+      "val_samples": 3000
+    }
+  ],
+  "panel_b_gains_percentage_points": {
+    "f1": 18.58760156309942,
+    "pr_auc": 28.556641415204
+  },
+  "notes": [
+    "Separate archived training runs in the two panels; do not pair panel (a)'s S&P baseline with panel (b)'s adapted model.",
+    "Single stored run per setting, not a multi-seed estimate; no uncertainty bars are inferred.",
+    "Panel (b) changes training entries (4500 to 22500) and validation distribution; training-update budgets are not matched by this comparison.",
+    "Both y axes start at zero. PR-AUC values are plotted as recorded in the original result files."
+  ],
+  "caption_zh": "相位坐标 QPP-QNN 的噪声鲁棒性与噪声感知恢复。左图：干净训练模型在固定干净验证阈值下的不同扰动响应。右图：椒盐 p=0.03 下，干净训练与混合噪声增广训练的 F1 和 PR-AUC。两面板来自不同训练运行，右图训练条目由 4500 增至 22500，并改变验证数据分布；所示数值不是多种子均值。",
+  "artifacts_sha256": {
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\phase_qpp_noise_robustness_and_adaptation.png": "23900b6c5ac80ea22f1c16b8d7e5b314795837034cf9627491ceb088456825dd",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\phase_qpp_noise_robustness_and_adaptation.svg": "02f9c91b04c1beb766da8ebcf0aabe428b5ccab3230176d1797df289a7c1017f"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "status": "complete",
+  "seed": 37,
+  "sigmas": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15,
+    0.16,
+    0.17,
+    0.18,
+    0.19,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "data_path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\runs\\qnn_improvement\\noise_5d8d\\feature_dim_noise_comparison_data\\feature_dataset_8d.npz",
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "old_checkpoints_available": false,
+  "old_checkpoint_reused": false,
+  "qnn_configs": {
+    "5": {
+      "data_path": "/Users/hronrad/codes/py/quantum/quantum_corner_keypoint_detection/outputs/feature_dim_noise_comparison_runs/5d_qnn_train_subset.npz",
+      "qnn_config": {
+        "n_qubits": 5,
+        "n_layers": 3,
+        "encoding_type": "ryrz",
+        "entanglement": "ring",
+        "readout": "all",
+        "shots": null,
+        "trainable_input_scaling": false,
+        "init_scale": 0.01
+      },
+      "train_config": {
+        "learning_rate": 0.01,
+        "batch_size": 24,
+        "epochs": 14,
+        "seed": 37,
+        "output_dir": "outputs/default_run",
+        "clip_value": 3.0
+      },
+      "feature_indices": null,
+      "feature_names": [
+        "Ix",
+        "Iy",
+        "lambda1",
+        "lambda2",
+        "R"
+      ],
+      "pos_weight": 4.0,
+      "test_split_source": "test"
+    },
+    "8": {
+      "data_path": "/Users/hronrad/codes/py/quantum/quantum_corner_keypoint_detection/outputs/feature_dim_noise_comparison_runs/8d_qnn_train_subset.npz",
+      "qnn_config": {
+        "n_qubits": 8,
+        "n_layers": 2,
+        "encoding_type": "ryrz",
+        "entanglement": "ring",
+        "readout": "all_zz",
+        "shots": null,
+        "trainable_input_scaling": true,
+        "init_scale": 0.01
+      },
+      "train_config": {
+        "learning_rate": 0.01,
+        "batch_size": 24,
+        "epochs": 14,
+        "seed": 37,
+        "output_dir": "outputs/default_run",
+        "clip_value": 3.0
+      },
+      "feature_indices": null,
+      "feature_names": [
+        "Ix",
+        "Iy",
+        "Ix2",
+        "Iy2",
+        "IxIy",
+        "lambda1",
+        "lambda2",
+        "R"
+      ],
+      "pos_weight": 4.0,
+      "test_split_source": "test"
+    }
+  },
+  "qnn_training": "Archived subsets 160/220 train, 80/100 checkpoint val; Adam lr=.01, batch24, 14epochs, positive weight4, seed37. Earliest best small-val F1 at probability .5.",
+  "mlp_training": "Original sklearn StandardScaler + MLPClassifier, full4500, ReLU (32,16)/(48,24), Adam lr=.003,batch128,max_iter350,random_state37; default regularization/convergence and unweighted loss.",
+  "threshold": "Full1500 clean validation; best F1 over unique scores plus0,.5,1; smallest threshold on ties. Frozen for Gaussian test sweep.",
+  "noise": "clip(full image + N(0,sigma^2),0,1); default_rng(37+int(sigma*1000)), full-array draws matching archived code; before9x9 patch features.",
+  "backend": "QNN: mathematically equivalent batched exact-statevector Torch implementation; numerical training replay, not recovered original PennyLane checkpoint. MLP: original sklearn implementation in separate existing Python.",
+  "aggregation": "Single training seed and one noise realization per sigma; no inferred SD/error bands.",
+  "no_test_selection": true,
+  "test_samples": 1500,
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "torch": "2.12.1+cu132",
+  "source_sha256": {
+    "scripts\\run_5d8d_gaussian_legacy.py": "e69e9c70fc8777df3bc4e23a2164b7c6fb79b7bec4c06a91d576f000befd7794",
+    "scripts\\legacy_noise_metrics.py": "add1c63b7956fc30a4593963e4ec4e83ce881e82e662561d9e0ea0367bd85290",
+    "scripts\\legacy_gaussian_mlp_worker.py": "f185e5ea6f6aab26e987a7f0a9f52e23772016a748f4d332b3a8ad130c820b35",
+    "scripts\\qnn_5d8d_torch.py": "ab1f174533bd0fbd5b63d1b30fe3a1b8f7d296da6aa170d2a65b45d38078aaba",
+    "preprocessing.py": "16b6448577b9b7e3db4ac57d94efb085f0cca93cb966ed9bbb843cebb12d4408",
+    "train_qnn.py": "147c9e3c5ee2f9c17928dd9fc819f219b8142a562d49ce6649739f65667740e8",
+    "qnn_circuit.py": "ede26debbd132ca1203065e9bb08c1779f075ed995268b7ab779e350d61e4458",
+    "scripts\\run_5d8d_noise_comparison.py": "050acff0c22635248b4feaca16e915f3ab7922d3d6f77c8b936aa1c9dde209c5"
+  },
+  "elapsed_seconds": 16.57357380000758,
+  "mlp_environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "sklearn": "1.7.2"
+  },
+  "feature_cache_sha256": "7b50af6af58f272d56032fc371a63452b4ec748bd41c1486687d5495acb70d86"
+}

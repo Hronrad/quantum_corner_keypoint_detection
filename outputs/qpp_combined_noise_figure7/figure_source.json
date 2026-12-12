@@ -1,0 +1,187 @@
+{
+  "action": "four_panel_redraw_from_existing_numeric_sources_no_training",
+  "source_sha256": {
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\qpp\\noise\\qpp_noise_robustness_results.json": "61ba49ac56ce1d25a36a1525b33c5b85ebe0e046fe534c8f76167dec803a32b8",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\outputs\\qpp\\noise_aware\\qpp_noise_aware_results.json": "4f4e2bd3b9dd28a3ea5ebff80a68c437d931f56e18ef71807f66ab2dcd092172",
+    "D:\\科研\\edge_psqr_quantum_edge\\main_zh.tex": "e0d7a047896b210b7079db79d9e7ef6007de5f34edcfabccd3d28fbfaff8754f",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\scripts\\draw_qpp_combined_noise_figure7.py": "65e20a0fe6ca7ef095190a9a30516cdcefb6c014ee303557dfca54837f248ce7",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\scripts\\draw_phase_qpp_noise_figure7.py": "da798435172f979945224a87565c0858d15229a7c3f612d907d96ab706dd524f"
+  },
+  "panel_a_phase_noise": [
+    {
+      "case": "clean",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.8810975609756098,
+      "recall": 0.9633333333333334,
+      "f1": 0.9203821656050956,
+      "roc_auc": 0.9917722222222222,
+      "pr_auc": 0.9492977619045871
+    },
+    {
+      "case": "gaussian_0.04",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.8533724340175953,
+      "recall": 0.97,
+      "f1": 0.9079563182527302,
+      "roc_auc": 0.9911416666666667,
+      "pr_auc": 0.9480667655773314
+    },
+    {
+      "case": "gaussian_0.08",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.7078384798099763,
+      "recall": 0.9933333333333333,
+      "f1": 0.826629680998613,
+      "roc_auc": 0.9876305555555556,
+      "pr_auc": 0.9254266740784048
+    },
+    {
+      "case": "blur_0.9",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.9691358024691358,
+      "recall": 0.5233333333333333,
+      "f1": 0.6796536796536796,
+      "roc_auc": 0.9616694444444445,
+      "pr_auc": 0.8667603593116899
+    },
+    {
+      "case": "saltpepper_0.03",
+      "name": "qpp_2q_lambda12_L2",
+      "feature_set": "lambda12",
+      "model": "qpp_qnn2",
+      "n_qubits": 2,
+      "layers": 2,
+      "test_samples": 1500,
+      "threshold": 0.5102686281097389,
+      "precision": 0.3333333333333333,
+      "recall": 0.9766666666666667,
+      "f1": 0.49703138252756573,
+      "roc_auc": 0.7999083333333332,
+      "pr_auc": 0.3719486487091915
+    }
+  ],
+  "panel_b_phase_recovery": [
+    {
+      "name": "clean_train_saltpepper_test",
+      "model_name": "qpp_qnn2_clean_train",
+      "feature_set": "lambda12",
+      "n_qubits": 2,
+      "layers": 2,
+      "train_samples": 4500,
+      "test_samples": 1500,
+      "val_f1": 0.9161290322580645,
+      "threshold": 0.6465219031296301,
+      "precision": 0.3767560664112388,
+      "recall": 0.9833333333333333,
+      "f1": 0.5447830101569714,
+      "roc_auc": 0.8418,
+      "pr_auc": 0.48567423081358496,
+      "setting": "clean train"
+    },
+    {
+      "name": "noise_aware_train_saltpepper_test",
+      "model_name": "qpp_qnn2_noise_aware",
+      "feature_set": "lambda12",
+      "n_qubits": 2,
+      "layers": 2,
+      "train_samples": 22500,
+      "test_samples": 1500,
+      "val_f1": 0.7768987341772152,
+      "threshold": 0.8453675461981172,
+      "precision": 0.6407035175879398,
+      "recall": 0.85,
+      "f1": 0.7306590257879656,
+      "roc_auc": 0.9326625,
+      "pr_auc": 0.7712406449656249,
+      "setting": "noise-aware train",
+      "val_samples": 3000
+    }
+  ],
+  "panel_c_schmidt_draft_noise": [
+    {
+      "case": "clean",
+      "source_label": "干净测试",
+      "f1": 0.9344,
+      "pr_auc": 0.9467
+    },
+    {
+      "case": "gaussian_0.04",
+      "source_label": "Gaussian，$\\sigma=0.04$",
+      "f1": 0.9246,
+      "pr_auc": 0.95
+    },
+    {
+      "case": "gaussian_0.08",
+      "source_label": "Gaussian，$\\sigma=0.08$",
+      "f1": 0.8732,
+      "pr_auc": 0.9449
+    },
+    {
+      "case": "blur_0.9",
+      "source_label": "Blur，$\\sigma=0.9$",
+      "f1": 0.6549,
+      "pr_auc": 0.9581
+    },
+    {
+      "case": "saltpepper_0.03",
+      "source_label": "椒盐 0.03，干净训练",
+      "f1": 0.5064,
+      "pr_auc": 0.553
+    }
+  ],
+  "panel_d_schmidt_draft_recovery": [
+    {
+      "setting": "clean train",
+      "source_label": "椒盐 0.03，干净训练",
+      "f1": 0.5064,
+      "pr_auc": 0.553
+    },
+    {
+      "setting": "noise-aware train",
+      "source_label": "椒盐 0.03，噪声感知训练",
+      "f1": 0.7128,
+      "pr_auc": 0.8146
+    }
+  ],
+  "schmidt_source_kind": "rounded manuscript table tab:noise values corresponding to Figure 7; not reproduced raw metrics",
+  "gains_percentage_points": {
+    "phase": {
+      "f1": 18.58760156309942,
+      "pr_auc": 28.556641415204
+    },
+    "schmidt_draft": {
+      "f1": 20.640000000000004,
+      "pr_auc": 26.159999999999993
+    }
+  },
+  "caption_zh": "相位 QPP-QNN 与 Schmidt-QPP 的噪声响应和噪声感知训练恢复。上排为相位 QPP-QNN 的已有实验记录，下排为初稿 Figure 7 对应的 Schmidt-QPP 表格数值。左列为干净训练模型在不同扰动下的 F1 和 PR-AUC，右列为椒盐 p=0.03 下的训练前后对照。纵轴均从 0 开始。相位两面板来自不同训练运行，且右上图训练条目由 4500 增至 22500，并改变验证分布。下排不是近期重建模型的复现实验；跨模型不构成严格匹配对照。",
+  "uncertainty": "No uncertainty estimates added; inputs do not provide a matched multi-seed comparison",
+  "artifacts_sha256": {
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qpp_combined_noise_robustness_and_adaptation.png": "2f232143990f5842154f9aed0a67ee7032b1e070c8f74d876dea7224a0aff069",
+    "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\docs\\qpp_combined_noise_robustness_and_adaptation.svg": "62ef4bf9dc305215bab1217edf985a5aa35297041a2a423ba1eccdf9b2ad1ce0"
+  }
+}

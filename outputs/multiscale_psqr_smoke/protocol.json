@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "smoke": true,
+  "seeds": [
+    17
+  ],
+  "views": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "blur_0.9",
+      0
+    ],
+    [
+      "zoom_0.8",
+      0
+    ],
+    [
+      "zoom_1.25",
+      0
+    ],
+    [
+      "gaussian_0.04",
+      1001
+    ],
+    [
+      "gaussian_0.08",
+      1001
+    ],
+    [
+      "sp_0.03",
+      1001
+    ]
+  ],
+  "scales": [
+    0.0,
+    1.0,
+    0.5,
+    2.0,
+    0.75,
+    1.25,
+    1.5,
+    2.5
+  ],
+  "dims": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "epochs": 2,
+  "batch": 256,
+  "lr": 0.01,
+  "eval_interval": 1,
+  "splits": {
+    "train": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "077647906a4ee4a609b1f2b918072e4bbd50232fe770c67c36a16b3e16dafcfb"
+    },
+    "val": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "833b64350a04cc35ccd734c3a29960d4a1a6d6ba2db1bb853d704ed34af6898e"
+    },
+    "test": {
+      "samples": 200,
+      "source_images": 8,
+      "positive_fraction": 0.2,
+      "positive_samples": 40,
+      "clean_feature_max_reproduction_error": 0.0,
+      "image_ids_sha256": "57d7e3533a729cbb2bac8e55fa3e6e3a449044f03ca4b9cfb537a6a8abb14350"
+    }
+  },
+  "few_image_ids": [
+    1
+  ],
+  "data_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "device": "cuda",
+  "python": "3.12.13",
+  "scipy": "1.18.0",
+  "torch": "2.12.1+cu132",
+  "numpy": "2.4.4",
+  "sources": {
+    "multiscale_psqr.py": "02237184060995e3deb45f4255f0b4f4ad340307be3ab90a81b72c8f83182f47",
+    "run_multiscale_psqr.py": "2fa870e7d5be3358fa3fc7711863efae6e707d53d49551b232ee74bb624d845c",
+    "run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "run_qpp_schmidt_gaussian_noise_aware.py": "174ac592f6236c6e6d381b683f0cf5b60e0f1809f548269f577d42089477b3cb",
+    "run_qpp_schmidt_saltpepper_noise_aware.py": "32b330fc495c8594715adb9824e8a024788202b895ae0a32fd212eb34562cba3"
+  },
+  "training_seconds": 4.542139400029555,
+  "elapsed_seconds": 5.265169500024058,
+  "fits": 52,
+  "test_rows": 364
+}

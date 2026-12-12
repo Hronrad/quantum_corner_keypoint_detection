@@ -1,0 +1,11 @@
+{
+  "checkpoints_replayed": 6,
+  "test_metric_rows_verified": 36,
+  "maximum_probability_replay_error": 0.0,
+  "source_image_disjoint": true,
+  "same_updates_per_training": 2,
+  "paired_clean_noise_initialization": true,
+  "data_sources_and_checkpoints_sha256_passed": true,
+  "thresholds_validation_only_and_frozen": true,
+  "summary_and_paired_gains_recomputed": true
+}

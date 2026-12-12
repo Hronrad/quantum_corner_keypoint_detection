@@ -1,0 +1,20 @@
+{
+  "model": "8d_qnn",
+  "regime": "noise_aware",
+  "seed": 41,
+  "best_epoch": 60,
+  "epochs": 60,
+  "steps": 1080,
+  "train_samples": 4500,
+  "parameters": 81,
+  "thresholds": {
+    "clean_val": 0.5761705652848507,
+    "mixed_val": 0.7257168537215538
+  },
+  "main_threshold_policy": "mixed_val",
+  "best_validation_ap": 0.73819662804551,
+  "best_validation_loss": 0.47303417325019836,
+  "initial_parameters_sha256": "cde096d41b9176c8f73e5623061a077c296073d8fc83ce3bea4907ab5fb25f27",
+  "training_seconds": 44.675052399979904,
+  "checkpoint_sha256": "2cc04f4c9275af97933663e2001487380a2ac3d16d15c23d25f4f8dbe4142ff6"
+}

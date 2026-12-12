@@ -1,0 +1,19 @@
+{
+  "model": "schmidt_25p",
+  "regime": "clean",
+  "seed": 67,
+  "best_epoch": 55,
+  "epochs": 60,
+  "steps": 1080,
+  "thresholds": {
+    "clean_val": 0.6903570706295132,
+    "mixed_val": 0.5051805609223152
+  },
+  "main_threshold_policy": "clean_val",
+  "checkpoint_validation": "clean",
+  "best_validation_ap": 0.887802564997495,
+  "best_validation_loss": 0.23061621189117432,
+  "parameters": 25,
+  "initial_parameters_sha256": "20131a080b2a4002be6398161fcc6e4158f21e74dc2d22fe7d9b32bdfb3c6621",
+  "training_seconds": 6.1589896000077715
+}

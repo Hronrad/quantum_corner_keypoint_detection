@@ -1,0 +1,19 @@
+{
+  "model": "phase_16p",
+  "regime": "noise_aware",
+  "seed": 29,
+  "best_epoch": 55,
+  "epochs": 60,
+  "steps": 1080,
+  "thresholds": {
+    "clean_val": 0.4013381946751664,
+    "mixed_val": 0.5987860189976787
+  },
+  "main_threshold_policy": "mixed_val",
+  "checkpoint_validation": "50_percent_clean_mixture",
+  "best_validation_ap": 0.6476007969042744,
+  "best_validation_loss": 0.579883873462677,
+  "parameters": 16,
+  "initial_parameters_sha256": "00222eb2f4c0af53dd44a7094c0e5619853d18bb88afed0d1286eeb0d6b1d3a4",
+  "training_seconds": 8.330139700003201
+}

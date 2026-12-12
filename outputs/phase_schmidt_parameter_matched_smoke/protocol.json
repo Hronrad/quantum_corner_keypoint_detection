@@ -1,0 +1,238 @@
+{
+  "status": "complete",
+  "created_utc": "2026-10-23T09:28:04.370320+00:00",
+  "task": "clean patch binary corner/junction classification; normalized-spectrum information matched",
+  "data_path": "D:\\code\\quantum_corner_keypoint_detection\\quantum_corner_keypoint_detection\\data\\feature_dataset_extended.npz",
+  "dataset_sha256": "aad6a2f7691346a073a78eaf27e6894ce4028f97a26bd077f30ad8f6e3a25b3b",
+  "dataset_audit": {
+    "train": {
+      "samples": 160,
+      "source_images": 105,
+      "positive_fraction": 0.5,
+      "zero_energy_samples": 59,
+      "unique_mu_rows": 102,
+      "mu_sha256": "18667974832250819da900b61db94a5e6bc511f14b2739a6ad0089e3d08581aa",
+      "labels_sha256": "95cb2b57a78f75c9e1a0a11f89da587dde1e9fa8be214b2ad36280231c4f5641"
+    },
+    "val": {
+      "samples": 160,
+      "source_images": 58,
+      "positive_fraction": 0.5,
+      "zero_energy_samples": 56,
+      "unique_mu_rows": 101,
+      "mu_sha256": "a18674e8ba629011bf118c323deea5685b6f1172e745588efcd72769fac31004",
+      "labels_sha256": "6aef3dd8a4d314362d22e05777514fe8c0da9bd01aff97652f798642aa8d49f3"
+    },
+    "test": {
+      "samples": 160,
+      "source_images": 58,
+      "positive_fraction": 0.5,
+      "zero_energy_samples": 58,
+      "unique_mu_rows": 100,
+      "mu_sha256": "9ffacad4a4ff7bb67cc21e0bbdf8dcd849301904861579c39984dc4f1fed937b",
+      "labels_sha256": "7fb77ebda8d2bcbe3c53d23f0257f141cdc58fa7eebbd5863460e8420297c066"
+    }
+  },
+  "source_image_disjoint": true,
+  "configuration_count": 8,
+  "seeds": [
+    17
+  ],
+  "smoke": true,
+  "epochs": 2,
+  "batch_size": 256,
+  "learning_rate": 0.01,
+  "optimizer": "Adam, default betas/epsilon, no weight decay",
+  "device": "cpu",
+  "threads": 1,
+  "loss": "BCEWithLogitsLoss; pos_weight = negatives/positives on training data",
+  "checkpoint": "max validation average precision; exact ties broken by smaller validation weighted BCE",
+  "threshold": "exact best F1 on validation probabilities; lowest threshold wins a tie; frozen for test",
+  "training_budget": "fixed epochs and identical minibatch orders; no early stopping or test tuning",
+  "initialization": "paired 0.05*N(0,1) circuit angles and head weights, zero bias; 16p head nested in 25p head",
+  "input": "mu=lambda/sum(lambda); zero-energy <=1e-8 maps to [1,0]; no total energy, no fitted normalization",
+  "phase_angles": "phi_j=pi*mu_j, injective input interval, no clipping; differs from original standardized raw lambda phase model",
+  "schmidt_upload": "Ry(2*atan2(sqrt(mu2),sqrt(mu1))) on q0 then CNOT(0,1); no reset on repeated upload",
+  "main_routes": "phase each_layer versus schmidt once, each at 16/25 parameters",
+  "controls": "phase versus schmidt with matched once and matched each_layer schedules",
+  "interpretation": "25-16 changes readout dimension, not variational depth; gate and measurement budgets not fully matched",
+  "uncertainty": "sample SD across training seeds; paired percentile bootstrap conditional on fixed test images",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.4",
+    "torch": "2.12.1+cu132"
+  },
+  "source_sha256": {
+    "scripts\\run_phase_schmidt_matched_comparison.py": "89aed2e0c5f92e78d593485a7de6321f64548a134fd2bd51702f777d842264d8",
+    "qpp_corner_qnn_github_package/src/qpp_corner/matched_encoding.py": "167f41c92c547ba0bb6c180d8e6ab8262a23d64852cd7a498ab6efb17d1f9110"
+  },
+  "resources": {
+    "phase_16p_once": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 4,
+      "total_parameters": 16,
+      "readout_observables": 3,
+      "encoding_applications": 1,
+      "single_qubit_gates": 16,
+      "cnot_gates": 2,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ"
+      ]
+    },
+    "phase_16p_each_layer": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 4,
+      "total_parameters": 16,
+      "readout_observables": 3,
+      "encoding_applications": 2,
+      "single_qubit_gates": 20,
+      "cnot_gates": 2,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ"
+      ]
+    },
+    "phase_25p_once": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 13,
+      "total_parameters": 25,
+      "readout_observables": 12,
+      "encoding_applications": 1,
+      "single_qubit_gates": 16,
+      "cnot_gates": 2,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ",
+        "XI",
+        "YI",
+        "IX",
+        "IY",
+        "XX",
+        "YY",
+        "(XY+YX)/2",
+        "(XZ+ZX)/2",
+        "(YZ+ZY)/2"
+      ]
+    },
+    "phase_25p_each_layer": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 13,
+      "total_parameters": 25,
+      "readout_observables": 12,
+      "encoding_applications": 2,
+      "single_qubit_gates": 20,
+      "cnot_gates": 2,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ",
+        "XI",
+        "YI",
+        "IX",
+        "IY",
+        "XX",
+        "YY",
+        "(XY+YX)/2",
+        "(XZ+ZX)/2",
+        "(YZ+ZY)/2"
+      ]
+    },
+    "schmidt_16p_once": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 4,
+      "total_parameters": 16,
+      "readout_observables": 3,
+      "encoding_applications": 1,
+      "single_qubit_gates": 13,
+      "cnot_gates": 3,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ"
+      ]
+    },
+    "schmidt_16p_each_layer": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 4,
+      "total_parameters": 16,
+      "readout_observables": 3,
+      "encoding_applications": 2,
+      "single_qubit_gates": 14,
+      "cnot_gates": 4,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ"
+      ]
+    },
+    "schmidt_25p_once": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 13,
+      "total_parameters": 25,
+      "readout_observables": 12,
+      "encoding_applications": 1,
+      "single_qubit_gates": 13,
+      "cnot_gates": 3,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ",
+        "XI",
+        "YI",
+        "IX",
+        "IY",
+        "XX",
+        "YY",
+        "(XY+YX)/2",
+        "(XZ+ZX)/2",
+        "(YZ+ZY)/2"
+      ]
+    },
+    "schmidt_25p_each_layer": {
+      "qubits": 2,
+      "variational_layers": 2,
+      "circuit_parameters": 12,
+      "head_parameters": 13,
+      "total_parameters": 25,
+      "readout_observables": 12,
+      "encoding_applications": 2,
+      "single_qubit_gates": 14,
+      "cnot_gates": 4,
+      "readout_labels": [
+        "ZI",
+        "IZ",
+        "ZZ",
+        "XI",
+        "YI",
+        "IX",
+        "IY",
+        "XX",
+        "YY",
+        "(XY+YX)/2",
+        "(XZ+ZX)/2",
+        "(YZ+ZY)/2"
+      ]
+    }
+  },
+  "elapsed_seconds": 2.4793176999955904,
+  "completed_models": 8,
+  "dataset_unchanged": true
+}

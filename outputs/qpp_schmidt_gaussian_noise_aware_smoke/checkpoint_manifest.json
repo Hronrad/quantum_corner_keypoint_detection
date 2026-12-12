@@ -1,0 +1,26 @@
+[
+  {
+    "path": "runs\\seed_17\\phase_16p_clean\\best_model.pt",
+    "sha256": "36bbdd1410cf4a3e881d0c5fb361457bd231eb055f672000749489001eefddbe"
+  },
+  {
+    "path": "runs\\seed_17\\phase_16p_noise_aware\\best_model.pt",
+    "sha256": "6f9839a6cb9aed74e19ff09ff87a5d9580b4e027db55638f46cc49d840756200"
+  },
+  {
+    "path": "runs\\seed_17\\schmidt_25p_clean\\best_model.pt",
+    "sha256": "52ae37c9cdf377a2826a73c089ad0f69b7dde9c1dffb372eead00b27e4c5249a"
+  },
+  {
+    "path": "runs\\seed_17\\schmidt_25p_noise_aware\\best_model.pt",
+    "sha256": "ed08b8247d7669158edee51bbb363f76deedd189ff91f2896036b7780fd0bbd3"
+  },
+  {
+    "path": "runs\\seed_17\\phase_25p_clean\\best_model.pt",
+    "sha256": "bba27e7713141f26d060cf9d2a23c5f806bb9fef619370abaccc0da52585eeb3"
+  },
+  {
+    "path": "runs\\seed_17\\phase_25p_noise_aware\\best_model.pt",
+    "sha256": "c2cf502e79c7d69cbc985ddffb12b16754b613e5996ab1776180232faa659df8"
+  }
+]
